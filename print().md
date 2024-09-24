@@ -8,6 +8,7 @@ print("world!")`
 will give:
 
 Hello,
+
 world
 
 as the output.
