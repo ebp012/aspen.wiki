@@ -6,10 +6,12 @@ Single-line comments are written as such:
 
 and multi-line comments like this:
 
-```# This
+```
+# This
 comment
 stretches
 multiple
-lines.;```
+lines.;
+```
 
 because linebreaks are ignored by the compiler.
