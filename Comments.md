@@ -2,6 +2,14 @@ Comments are lines of text that are ignored by the compiler that are commonly us
 
 Single-line comments are written as such:
 
-`# This is a comment.`
+`# This is a comment.;`
 
-although multi-line comments are not yet supported.
+and multi-line comments like this:
+
+`# This
+> comment
+> stretches
+> multiple
+> lines.;`
+
+because linebreaks are ignored by the compiler.
