@@ -7,9 +7,9 @@ Single-line comments are written as such:
 and multi-line comments like this:
 
 `# This
-> comment
-> stretches
-> multiple
-> lines.;`
+comment
+stretches
+multiple
+lines.;`
 
 because linebreaks are ignored by the compiler.
