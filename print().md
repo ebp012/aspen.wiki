@@ -2,8 +2,10 @@ The `print()` routine is used to print lines of text starting and ending on a ne
 
 For example:
 
-`print("Hello,");
-print("world!")`
+```
+print("Hello,");
+print("world!");
+```
 
 will give:
 
