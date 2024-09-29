@@ -6,4 +6,4 @@
 * Basic
     * [Variables](https://github.com/ebp012/Aspen/wiki/Variables)
     * [Comments](https://github.com/ebp012/Aspen/wiki/Comments)
-    * [Escape characters](https://github.com/ebp012/Aspen/wiki/Escape characters)
+    * [Escape characters](https://github.com/ebp012/Aspen/wiki/Escape%20characters)
