@@ -12,7 +12,9 @@ The number of repetitions can also be a variable, as shown below:
 ```
 $i = 20;
 $a = 0;
-repeat(i){print(a=a+1)};
+repeat (i) {
+    print(a=a+1)
+};
 print("Done");
 ```
 This code will perform the same function. However, it's best practice not to declare unnecessary variables in order to keep one's code clean.
