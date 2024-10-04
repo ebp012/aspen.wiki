@@ -18,3 +18,13 @@ repeat (i) {
 print("Done");
 ```
 This code will perform the same function. However, it's best practice not to declare unnecessary variables in order to keep one's code clean.
+
+The repeat loop also supports infinite loops when no parameter is supplied for the repetitions:
+```
+$a = 0;
+repeat {
+    print(a=a+1)
+};
+print("Done");
+```
+This code will continuously print larger and larger numbers until the 32-bit integer limit is reached. However, it is strongly advised not to include these unsparingly as they can quickly consume a large amount of system memory. Of course, infinite loops have their applications where they may be used.
