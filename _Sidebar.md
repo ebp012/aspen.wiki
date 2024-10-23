@@ -12,7 +12,29 @@
     * [while Loops](https://github.com/ebp012/Aspen/wiki/while)
     * [until Loops](https://github.com/ebp012/Aspen/wiki/until)
     * [repeat Loops](https://github.com/ebp012/Aspen/wiki/repeat)
-    * [for Loops](https://github.com/ebp012/Aspen/wiki/for)
+* Mathematics
+    * Quadratics
+        * [zeroM & zeroP](https://github.com/ebp012/Aspen/wiki/math.quad)
+        * [dops](https://github.com/ebp012/Aspen/wiki/math.quad.dops)
+    * Cubics
+        * [zeroA, zeroB, & zeroC](https://github.com/ebp012/Aspen/wiki/math.cube)
+        * [dopc](https://github.com/ebp012/Aspen/wiki/math.cube.dopc)
+    * Complex Numbers
+        * [plus](https://github.com/ebp012/Aspen/wiki/math.complex.plus)
+        * [minus](https://github.com/ebp012/Aspen/wiki/math.complex.minus)
+        * [times](https://github.com/ebp012/Aspen/wiki/math.complex.times)
+    * Trigonometry
+        * [sin & arcsin](https://github.com/ebp012/Aspen/wiki/math.trig.sin)
+        * [cos & arccos](https://github.com/ebp012/Aspen/wiki/math.trig.cos)
+        * [tan & arctan](https://github.com/ebp012/Aspen/wiki/math.trig.tan)
+        * [csc & arccsc](https://github.com/ebp012/Aspen/wiki/math.trig.csc)
+        * [sec & arcsec](https://github.com/ebp012/Aspen/wiki/math.trig.sin)
+        * [cot & arccot](https://github.com/ebp012/Aspen/wiki/math.trig.cot)
+        * [versin & arcversin](https://github.com/ebp012/Aspen/wiki/math.trig.versin)
+        * [cvs & arccvs](https://github.com/ebp012/Aspen/wiki/math.trig.cvs)
+        * [exsec & arcexsec](https://github.com/ebp012/Aspen/wiki/math.trig.exsec)
+        * [excsc & arcexcsc](https://github.com/ebp012/Aspen/wiki/math.trig.excsc)
+        * [crd & arccrd](https://github.com/ebp012/Aspen/wiki/math.trig.crd)
 * Miscellaneous
     * [Comments](https://github.com/ebp012/Aspen/wiki/Comments)
     * [Escape characters](https://github.com/ebp012/Aspen/wiki/Escape%20characters)
