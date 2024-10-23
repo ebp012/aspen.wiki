@@ -30,10 +30,10 @@
         * [csc & arccsc](https://github.com/ebp012/Aspen/wiki/math.trig.csc)
         * [sec & arcsec](https://github.com/ebp012/Aspen/wiki/math.trig.sin)
         * [cot & arccot](https://github.com/ebp012/Aspen/wiki/math.trig.cot)
-        * [versin & arcversin](https://github.com/ebp012/Aspen/wiki/math.trig.versin)
+        * [versin & arcversin](https://github.com/ebp012/Aspen/wiki/math.trig.vsn)
         * [cvs & arccvs](https://github.com/ebp012/Aspen/wiki/math.trig.cvs)
-        * [exsec & arcexsec](https://github.com/ebp012/Aspen/wiki/math.trig.exsec)
-        * [excsc & arcexcsc](https://github.com/ebp012/Aspen/wiki/math.trig.excsc)
+        * [exsec & arcexsec](https://github.com/ebp012/Aspen/wiki/math.trig.xsc)
+        * [excsc & arcexcsc](https://github.com/ebp012/Aspen/wiki/math.trig.xcc)
         * [crd & arccrd](https://github.com/ebp012/Aspen/wiki/math.trig.crd)
 * Miscellaneous
     * [Comments](https://github.com/ebp012/Aspen/wiki/Comments)
