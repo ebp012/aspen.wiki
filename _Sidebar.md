@@ -35,6 +35,7 @@
         * [exsec & arcexsec](https://github.com/ebp012/Aspen/wiki/math.trig.xsc)
         * [excsc & arcexcsc](https://github.com/ebp012/Aspen/wiki/math.trig.xcc)
         * [crd & arccrd](https://github.com/ebp012/Aspen/wiki/math.trig.crd)
+        * [arc & arcarc](https://github.com/ebp012/Aspen/wiki/math.trig.arc)
 * Miscellaneous
     * [Comments](https://github.com/ebp012/Aspen/wiki/Comments)
     * [Escape characters](https://github.com/ebp012/Aspen/wiki/Escape%20characters)
